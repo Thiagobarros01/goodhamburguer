@@ -1,0 +1,6 @@
+CREATE TABLE produto (
+    id BIGSERIAL PRIMARY KEY ,
+    nome VARCHAR(255) NOT NULL,
+    preco NUMERIC(10,2),
+    categoria_id BIGINT NOT NULL
+);

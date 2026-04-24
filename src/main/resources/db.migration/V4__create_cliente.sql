@@ -1,0 +1,4 @@
+CREATE TABLE cliente (
+    id BIGSERIAL PRIMARY KEY ,
+    nome VARCHAR(200) NOT NULL
+);
